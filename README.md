@@ -555,49 +555,57 @@ Generated outputs are stored in the `outputs/` directory.
 
 ## 📊 Output and Visualizations
 
-The project generates multiple visualizations to help understand the dataset and evaluate the trained models.
-
 ### 1. Target Distribution
 
 Displays the distribution of Retained and Dropout students.
 
-**File:** `1_target_distribution.png`
+![Target Distribution](outputs/plots/1_target_distribution.png)
 
 ### 2. Correlation Heatmap
 
 Shows the relationships between numerical features and helps identify potentially important attributes.
 
-**File:** `2_correlation_heatmap.png`
+![Correlation Heatmap](outputs/plots/2_correlation_heatmap.png)
 
 ### 3. Class Attribute Comparison
 
 Compares selected student attributes across the target classes.
 
-**File:** `3_class_attribute_comparison.png`
+![Class Attribute Comparison](outputs/plots/3_class_attribute_comparison.png)
 
 ### 4. Feature Importance
 
 Displays the relative importance of features in the Random Forest model.
 
-**File:** `4_feature_importance.png`
+![Feature Importance](outputs/plots/4_feature_importance.png)
 
 ### 5. Model Comparison Chart
 
 Provides a visual comparison of the performance of the five machine learning algorithms.
 
-**File:** `5_model_comparison_chart.png`
+![Model Comparison](outputs/plots/5_model_comparison_chart.png)
 
 ### 6. Confusion Matrices
 
-Individual confusion matrices are generated for each classification algorithm.
+**Logistic Regression**
 
-- `cm_logistic_regression.png`
-- `cm_decision_tree.png`
-- `cm_random_forest.png`
-- `cm_knn.png`
-- `cm_svm.png`
+![Logistic Regression Confusion Matrix](outputs/plots/cm_logistic_regression.png)
 
-These visualizations help identify correct predictions, false alarms, and missed dropout cases.
+**Decision Tree**
+
+![Decision Tree Confusion Matrix](outputs/plots/cm_decision_tree.png)
+
+**Random Forest**
+
+![Random Forest Confusion Matrix](outputs/plots/cm_random_forest.png)
+
+**KNN**
+
+![KNN Confusion Matrix](outputs/plots/cm_knn.png)
+
+**SVM**
+
+![SVM Confusion Matrix](outputs/plots/cm_svm.png)
 
 ## 💾 Saved Models
 
