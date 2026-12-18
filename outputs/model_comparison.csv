@@ -1,0 +1,6 @@
+Model,Threshold,Best_CV_F1,Test_Accuracy,Dropout_Precision,Dropout_Recall,Dropout_F1,ROC_AUC,Best_Params
+Logistic Regression,0.5,0.5786,0.7457,0.4744,0.7493,0.581,0.8179,"{'clf__C': 10.0, 'clf__class_weight': 'balanced'}"
+Random Forest,0.5,0.5838,0.7587,0.491,0.6926,0.5746,0.8082,"{'clf__class_weight': 'balanced', 'clf__max_depth': None, 'clf__min_samples_leaf': 10, 'clf__n_estimators': 200}"
+Decision Tree,0.5,0.5624,0.7073,0.4303,0.7521,0.5474,0.7907,"{'clf__class_weight': 'balanced', 'clf__max_depth': 4, 'clf__min_samples_leaf': 50}"
+KNN,0.35,0.7826,0.7927,0.5682,0.4958,0.5295,0.7816,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 21, 'clf__weights': 'uniform'}"
+SVM,0.5,0.5775,0.8157,0.68,0.4093,0.5111,0.8168,"{'clf__C': 1.0, 'clf__class_weight': 'balanced', 'clf__kernel': 'linear'}"
